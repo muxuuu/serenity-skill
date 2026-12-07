@@ -136,6 +136,10 @@ python3 scripts/validate_skill.py .
 
 This checks the skill name, description and directory, not investment conclusions.
 
+Run the same package structure check in your browser:
+
+[![Run now](https://env.now/badges/run-now.svg)](https://env.now/bash+python/gh/muxuuu/serenity-skill?entrypoint=scripts/validate_skill.py)
+
 ## Repository layout
 
 ```text
