@@ -14,6 +14,7 @@ Grade a claim by how directly the material supports it, not just by the prestige
 | Product page or demonstration | Product positioning and claimed capability | Installed base, production volume or market share |
 | Industry research or media | The underlying observations, estimates and assumptions disclosed | Facts not supported by its own sources |
 | Social post | The author's published thesis or lead | Company facts, returns or supplier relationships asserted in it |
+| Industry interview/channel check | Public role of the speaker (if any), date, first-hand observation and incentives | Representativeness, customer identity, orders or industry-wide scarcity; anonymous or unverifiable claims remain leads |
 
 A report can contain both reported financial figures and management forecasts or commissioned market estimates. Identify which part you are using. Copying an estimate into an exchange filing does not turn it into an independently verified customer fact.
 

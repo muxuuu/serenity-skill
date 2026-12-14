@@ -25,6 +25,8 @@ Compare the relevant layers: end demand, system integration, modules, chips/devi
 
 Include obvious leaders, plausible upstream suppliers, and alternative technical routes. Look for concrete constraints such as qualification lead time, yield, expansion difficulty, supplier concentration, or capacity reservations. Check whether the proposed constraint is temporary, expanding, or already easing.
 
+For the proposed constraint identify competing end uses, substitutable capacity, time horizon, and distinguish talks, reservation, binding minimums, deposits and deliveries; mark undisclosed terms unknown.
+
 Use global supply-chain evidence even when the final candidates are A-share companies. A market preference changes which securities the user studies, not where demand or competition comes from.
 
 ## Trace the company to earnings
@@ -38,6 +40,8 @@ Work through the links that matter for this company:
 | Is the business material? | Product or segment revenue, disclosed order size | Assigning all company growth to the new theme |
 | Does scarcity benefit shareholders? | Pricing, margin, utilization, cash flow, capex and financing | Assuming technical importance guarantees profit |
 | Is the expectation already priced in? | Dated price/market cap and comparable earnings or sales | Calling a company cheap without a valuation basis |
+
+Match product specification and time period; distinguish theoretical capacity at stated utilization and price from orders, shipped revenue, cash funding and dilution; label illustrative scenarios and assumptions.
 
 Read the financial notes when headline profit growth changes the conclusion. Investment income, fair-value gains, grants, share-based compensation, acquisitions, and currency effects can make earnings growth differ from operating progress. Keep reported and adjusted measures labeled, and compare like periods.
 
@@ -61,6 +65,8 @@ Follow evidence that supports the company as seriously as evidence that weakens 
 ## Compare and close
 
 Present the most relevant layers first, then explain the company priorities using the evidence rules in [evidence-ladder.md](evidence-ladder.md). Keep economic importance, evidence confidence, and stock valuation distinct.
+
+For a material change cite the dated earlier thesis, new evidence, what changed and what did not; absence of an earlier statement is not a reversal.
 
 If material evidence remains unavailable after checking the relevant disclosures, report what was checked, what remains unknown, and which future disclosure could resolve it. For a company challenge, distinguish a contradicted claim from a plausible but unverified one.
 
