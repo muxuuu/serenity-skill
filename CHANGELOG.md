@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1 — 2026-12-15
+
+- Added checks for competing capacity and contract terms, dated thesis changes, interview/channel evidence limits, and product-period and capacity-to-earnings distinctions.
+
 ## 1.1.0 — 2026-09-14
 
 - Focused the default workflow on A-share technology and advanced-manufacturing research, while preserving explicit cross-market requests.
